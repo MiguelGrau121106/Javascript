@@ -1,0 +1,47 @@
+#tarjeta-perfil{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+
+
+    box-shadow: 5px 5px 15px rgba(0, 0, 255, 0.3 ) ;
+    margin-left: 35%;
+    margin-right: 35%;
+
+    margin-top: 5%;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+#foto-perfil{
+    padding-top: 10%;
+    width: 90%;
+    height: 20%;
+}
+
+#contenedor-botones{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5%;
+    height: 20%;
+
+}
+
+.boton{
+    background-color: cadetblue;
+    margin: 5px;
+    height: 60px;
+    color: whitesmoke;
+    font-weight: bold;
+    width: 10%;
+    border-radius: 30px;
+
+}
+
+#descripcion-usuario{
+    margin: 0 5% 5% 5%;
+}
